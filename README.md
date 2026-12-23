@@ -1,4 +1,4 @@
-# Kevin Brought the Girlfriend
+# Mr. Cho's Left Shoe
 
 [![make.fun bounty](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 [![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/iqbalrebel27/elevator-excuse-1223/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
@@ -8,9 +8,9 @@ Entry for the make.fun bounty **"The Funniest One-Line Excuse Your
 Elevator"**: exactly one line, first-person elevator, explaining why
 it stopped between floors.
 
-The elevator knows its passengers. Kevin from 12A has been rehearsing
-his breakup speech inside it every Friday — and today, finally, he
-brought the girlfriend. Nobody is leaving before the ending.
+Mr. Cho wedges the doors open with his left shoe every day. Today
+the elevator kept the shoe, stopped between 8 and 9, and waited.
+His wife has just offered the right one. Negotiations are ongoing.
 
 ## How it works
 
